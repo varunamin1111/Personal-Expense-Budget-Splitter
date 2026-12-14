@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Monthly Expense Tracker</h1>
+
+    <section class="summary">
+      <div>Budget: ₹<span id="budget-amount">0</span></div>
+      <div>Spent: ₹<span id="spent-amount">0</span></div>
+      <div>Remaining: ₹<span id="remaining-amount">0</span></div>
+    </section>
+
+    <form id="budget-form" class="box">
+      <label for="budget-input">Set Monthly Budget (₹)</label>
+      <input type="number" id="budget-input" min="0" placeholder="e.g. 5000" required />
+      <button type="submit">Save Budget</button>
+    </form>
+
+    <form id="expense-form" class="box">
+      <label for="title-input">Expense Title</label>
+      <input type="text" id="title-input" placeholder="e.g. Tea, Auto, Books" required />
+
+      <label for="amount-input">Amount (₹)</label>
+      <input type="number" id="amount-input" min="1" placeholder="e.g. 60" required />
+
+      <button type="submit">Add Expense</button>
+    </form>
+
+    <section class="box">
+      <h2>Expenses</h2>
+      <ul id="expense-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
